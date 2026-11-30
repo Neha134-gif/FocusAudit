@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Streamlit local secrets/cache
+.streamlit/
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+.vscode/
